@@ -1,0 +1,857 @@
+*,::before,::after{
+    margin: 0;
+    padding: 0 ;
+}
+html{
+    font-size: 62.5%;
+}
+header{
+    /* border: 2px solid red; */
+    
+}
+#logo{
+    /* border: 2px solid red; */
+    height: 4rem;
+    display: flex;
+    justify-content: space-between;
+    background-color: #1c261a;
+}
+nav{
+    /* border: 2px solid blue;; */
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+}
+#logo div:first-child{
+    /* border: 2px solid green; */
+    height: 4rem;
+    width: 27rem;
+    margin-top: 0.3rem;
+} 
+#logo div:last-child{
+    /* border: 2px solid green; */
+    height: 4rem;
+    width: 20rem;
+}
+nav ul{
+    /* border: 2px solid black;; */
+    display:flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-left: 11rem;
+    background-color: #ffffff;
+}
+#logo > div:first-child{
+    display: flex;
+    justify-content: center;
+}
+#logo > div:last-child{
+    display: flex;
+    justify-content: center;
+}
+#logo > div:first-child > div:first-child{
+    height: 2.5rem;
+    width: 5rem;
+    margin: 0.5rem 0.8rem;
+ 
+}
+#logo > div:first-child > div:last-child > p{
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+    margin-left: 0.5rem;
+    color: #ffffff;
+}  
+#logo > div:first-child hr{
+    margin-top: 0.5rem;
+    margin-bottom: 0.6rem;
+    color: #ffffff;
+}
+nav ul li{
+    list-style: none;
+  
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 0.8rem;
+    font-family: proppins, sans serif;
+}
+nav ul li a:hover{
+    color: #52b946;
+}
+#logo > div:last-child > div:first-child{
+    padding-top: 1.5rem;
+    padding-left: 5rem;
+    width: 13rem;
+    display: flex;
+    gap: 0.6rem;
+}
+#logo > div:last-child > div:last-child{
+    padding-top: 1.3rem;
+    padding-left: 0.4rem;
+}
+#logo > div:last-child > div:last-child a{
+    text-decoration: none;
+    color: black;;
+    border: 0.5px solid #52b946;
+    padding: 0.6rem 0.6rem;
+    font-size: 0.9rem;
+    border-radius: 0.5rem;
+    color: #52b946;
+    background-color: #ffffff;
+    font-family: proppins, sans serif;
+}
+#hero{
+    /* border: 2px solid blue;; */
+    height: 25rem;
+    display: flex;
+    justify-content: center;
+    flex-direction:column;
+    background: linear-gradient(#1c261aad) ,url(images/hero.jpg) center no-repeat fixed;
+    background-size: cover;
+    gap: 0.2rem;
+    padding-left: 7rem;
+}
+#hero strong:first-child{
+    font-size: 2.5rem;
+    color:#f2f2f2;
+    opacity: 0.9;
+    font-family: proppins, sans serif;
+}
+#hero strong:nth-child(2){
+    color:#f2f2f2;
+    opacity: 0.9;
+}
+#hero > div{
+    margin-top: 3rem;
+}
+#hero > div a{
+    text-decoration: none;
+    color: #f2f2f2;
+    border: 1px solid #f2f2f2;
+    padding: 0.6rem 1.2rem;
+    border-radius: 1.2rem;
+    background-color: #0d6502;;
+    opacity: 0.7;
+}
+#presentation{
+    /* border: 2px solid red; */
+    height: 10rem;
+    display: flex;
+    justify-content:center;
+    gap: 0.8rem;
+}
+#presentation div:first-child{
+    margin-top: 2rem;
+    border: 1px solid blue;
+    height: 5rem;
+    width: 7rem;
+    border-radius: 0.5rem;
+    border: none;
+    box-shadow: 0 0 3px 2px rgb(0,0,0,0.2)
+    
+}
+#presentation div:first-child p{
+    padding-top: 1.9rem;
+    padding-left: 2.5rem;
+    font-size: 0.9rem;
+    font-family: proppins, sans serif;
+}
+#presentation div:nth-child(2){
+    margin-top: 2rem;
+    border: 1px solid blue;
+    height: 5rem;
+    width: 7rem;
+    border-radius: 0.5rem;
+    border: none;
+    box-shadow: 0 0 3px 2px rgb(0,0,0,0.2)
+    
+}
+#presentation div:nth-child(2) p{
+    padding-top: 1.9rem;
+    padding-left: 1.5rem;
+    font-size: 0.9rem;
+    font-family: proppins, sans serif;
+}
+#presentation div:last-child{
+    margin-top: 2rem;
+    border: 1px solid blue;
+    height: 5rem;
+    width: 7rem;
+    border-radius: 0.5rem;
+    border: none;
+    box-shadow: 0 0 3px 2px rgb(0,0,0,0.2)
+    
+}
+#presentation div:last-child p{
+    padding-top: 1.9rem;
+    padding-left: 1.6rem;
+    font-size: 0.9rem;
+    font-family: proppins, sans serif;
+}
+.reduction p{
+    position: absolute;
+    top: 30.2rem;
+    right: 7rem;
+    border: 1px solid black;
+    font-size: 1.1rem;
+    padding: 0.5rem 1.6rem;
+    border-radius: 0.4rem;
+    background-color: #47574b;
+    color: #ffffff;
+    border: none;
+    font-family: proppins, sans-serif;
+
+}
+#presentation2{
+    margin-top: 5rem;
+    /* border: 2px solid red; */
+    height: 25rem;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+#presentation2 > div{
+    /* border: 2px solid blue; */
+    height: 15rem;
+    width: 23rem;
+}
+#presentation2 span{
+    word-spacing: 0.8rem;
+}
+#presentation2 > div:first-child p{
+    /* border: 2px solid blue; */
+    width: 22.5rem;
+    font-size: 0.8rem;
+    font-family: proppins, sans serif;
+    line-height: 1.1rem;
+    margin-top: 0.5rem;
+}
+#presentation2 > div:first-child h2{
+    font-family: proppins, sans-serif;
+    font-size: 1rem;
+}
+#presentation2 > div:first-child hr{
+    margin-top: 1.5rem;
+    margin-bottom: 0.3rem;
+    margin-right: 17.5rem;
+}
+#presentation2 > div:first-child img{
+    position: absolute;
+    top: 47.5rem;
+    left: 8.5rem;
+   
+}
+#presentation2 > div:last-child img{
+    border-radius: 0.8rem;
+}
+#presentation2 > div:last-child{
+    margin-top: 2rem;
+}
+#presentation3{
+    /* border: 2px solid red; */
+    height: 15rem ;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 4rem;
+}
+#presentation3 > div{
+    border: 0.8px solid #52b946;
+    height: 10.5rem ;
+    width: 10rem;
+    border-radius: 1.5rem;
+}
+
+#presentation3 > div:first-child img{
+    position: absolute;
+    top: 73.2rem;
+    left: 10.5rem;
+}
+
+#presentation3 > div:first-child h3{
+    font-size: 0.8rem;
+    margin-top: 2.5rem;
+    margin-left: 3rem;
+    margin-right: 1rem;
+    margin-bottom: 0.8rem;
+    font-family: proppins, sans-serif;
+    color: #47574b;
+} 
+#presentation3 > div:first-child hr{
+    color: #52b946;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+#presentation3 > div:first-child p{
+    margin-top: 0.7rem;
+    margin-left: 1.6rem;
+    margin-right: 1.5rem;
+    font-size: 0.9rem;
+    font-family: proppins, sans-serif;
+    color: #47574b;
+}
+.barre{
+    border: 0.5px solid #52b946;
+}
+.barre2{
+    border: 1px solid #52b946;
+}
+#presentation3 > div:nth-child(2) img{
+    position: absolute;
+    top: 73.2rem;
+    left: 22.2rem;
+}
+#presentation3 > div:nth-child(2) h3{
+    font-size: 0.8rem;
+    margin-top: 2.5rem;
+    margin-left: 3rem;
+    margin-right: 1rem;
+    margin-bottom: 0.8rem;
+    font-family: proppins, sans-serif;
+    color: #47574b;
+} 
+#presentation3 > div:nth-child(2) hr{
+    color: #52b946;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+#presentation3 > div:nth-child(2) p{
+    margin-top: 0.7rem;
+    margin-left: 1.4rem;
+    margin-right: 1.5rem;
+    font-size: 0.9rem;
+    font-family: proppins, sans-serif;
+    color: #47574b;
+}
+#presentation3 > div:nth-child(3) img{
+    position: absolute;
+    top: 73.2rem;
+    left: 33.8rem;
+}
+#presentation3 > div:nth-child(3) h3{
+    font-size: 0.8rem;
+    margin-top: 2.5rem;
+    margin-left: 2rem;
+    margin-bottom: 0.8rem;
+    font-family: proppins, sans-serif;
+    color: #47574b;
+} 
+#presentation3 > div:nth-child(3) hr{
+    color: #52b946;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+#presentation3 > div:nth-child(3) p{
+    margin-top: 0.7rem;
+    margin-left: 2rem;
+    margin-right: 1rem;
+    font-size: 0.9rem;
+    font-family: proppins, sans-serif;
+    color: #47574b;
+}
+#presentation3 > div:nth-child(4) img{
+    position: absolute;
+    top: 73.2rem;
+    left: 45.6rem;
+}
+#presentation3 > div:nth-child(4) h3{
+    font-size: 0.8rem;
+    margin-top: 2.5rem;
+    margin-left: 2rem;
+    margin-bottom: 0.8rem;
+    font-family: proppins, sans-serif;
+    color: #47574b;
+} 
+#presentation3 > div:nth-child(4) hr{
+    color: #52b946;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+#presentation3 > div:nth-child(4) p{
+    margin-top: 0.7rem;
+    margin-left: 2.6rem;
+    margin-right: 1rem;
+    font-size: 0.9rem;
+    font-family: proppins, sans-serif;
+    color: #47574b;
+}
+.image{
+    border-radius: 0.2rem;
+}
+.barre0{
+    border: 0.5px solid #ffffff;
+}
+#presentation2 > div:last-child p{
+    font-size: 0.4rem;
+    position: absolute;
+    right: 25rem;
+    top: 62.7rem;
+    color: #47574b;
+}
+.arriere-plan{
+    border: 2px solid #ffffff;
+    width: 4.8rem;
+    position: absolute;
+    left: 9rem;
+    top: 75.4rem;
+   
+}
+.arriere-plan2{
+    border: 2px solid #ffffff;
+    width: 4.8rem;
+    position: absolute;
+    left: 20.4rem;
+    top: 75.4rem;
+   
+}
+.arriere-plan3{
+    border: 2px solid #ffffff;
+    width: 4.8rem;
+    position: absolute;
+    left: 32.3rem;
+    top: 75.4rem;
+   
+}
+.arriere-plan4{
+    border: 2px solid #ffffff;
+    width: 4.8rem;
+    position: absolute;
+    left: 44rem;
+    top: 75.4rem;
+   
+}
+#cours{
+    /* border: 2px solid black; */
+    height: 5rem;
+    margin-bottom: 1rem;
+    margin-top: 3rem;
+}
+#cours hr{
+    margin-left: 26rem;
+    margin-right: 26rem;
+}
+#cours h2{
+    margin-left: 26rem;
+    font-family: proppins, sans-serif;
+    margin-top: 0.5rem;
+}
+#cours img{
+    margin-left: 29.5rem;
+    position: absolute;
+    top: 93.2rem;
+}
+#presentation4{
+    /* border: 2px solid red; */
+    height: 28rem;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 15rem;
+}
+#presentation4 > div{
+    /* border: 2px solid blue; */
+    height: 12rem;
+    width: 11rem;
+    border-radius: 0.5rem;
+  
+}
+#presentation4 > div:first-child{
+    background:  url(images/photos/formations/bts_atv.jpg) center/cover;
+}
+#presentation4 > div:nth-child(2){
+    background: url(images/photos/formations/bts_ata.jpg) center/cover;
+}
+#presentation4 > div:nth-child(3){
+    background: url(images/photos/formations/mi-img1.jpg) center/cover;
+}
+#presentation4 > div:nth-child(4){
+    background: url(images/photos/formations/l_aade.jpg) center/cover;
+}
+#presentation4 > div:nth-child(5){
+    background: url(images/photos/formations/mi-img2.jpg) center/cover;
+}
+#presentation4 > div:nth-child(6){
+    background: url(images/photos/formations/mi-img3.jpg) center/cover;
+}
+#presentation4 a{
+    position: absolute;
+    top: 133rem;
+    border: 1px solid #47574b;
+    text-decoration: none;
+    font-family: proppins, sans-serif;
+    font-size: 0.8rem;
+    padding: 0.8rem 0.7rem;
+    color: #1c261a;
+    border-radius: 1.3rem;
+}
+#presentation4 a:hover{
+    color: #ffffff;
+    background-color: #1c261a;
+    border: none;
+    transform: scale(0.9);
+    transition: 1s;
+}
+#presentation4 > div p{
+   margin-top: 9.8rem;
+   font-size: 0.7rem;
+   margin-left: 0.5rem;
+   margin-left: 0.5rem;
+   color: #ffffff;
+   font-family: proppins, sans-serif;
+}
+#presentation5{
+    /* border: 2px solid black; */
+    height: 25rem;
+    display: flex;
+    justify-content: center;
+    gap: 1.8rem;
+    margin-top: 28rem;
+}
+#presentation5 > div{
+    /* border: 2px solid red; */
+    height: 18rem;
+    width: 15rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+#presentation5 > div:first-child > div:first-child{
+    /* border: 2px solid blue; */
+    height: 4rem;
+    width: 8.7rem;
+    margin-left: 0.5rem;
+}
+#presentation5 > div:first-child > div:first-child hr{
+    margin-right: 0.6rem;
+}
+#presentation5 > div:first-child > div:first-child h2{
+    font-size: 1.3rem;
+    font-family: proppins, sans-serif;
+    margin-top: 0.3rem;
+}
+#presentation5 > div:first-child > div:nth-child(2){
+    /* border: 2px solid blue; */
+    height: 2.3rem;
+    width: 13rem;
+    margin-left: 0.5rem;
+}
+#presentation5 > div:first-child > div:nth-child(3){
+    /* border: 2px solid blue; */
+    height: 10.4rem;
+    width: 14.6rem;
+    display: flex;
+    justify-content: space-between;
+    
+}
+#presentation5 > div:first-child > div:first-child img{
+    position: absolute;
+    top: 155.1rem;
+    left: 17rem;
+}
+#presentation5 > div:first-child > div:nth-child(2) strong{
+    font-size: 0.8rem;
+    font-family: proppins, sans-serif;
+}
+#presentation5 > div:first-child > div:nth-child(3) div{
+    /* border: 1px solid black; */
+    height: 9.5rem;
+    width: 0.5rem;
+}
+#presentation5 > div:first-child > div:nth-child(3) div:first-child{
+    display: flex;
+    justify-content: center;
+}
+#presentation5 > div:first-child > div:nth-child(3) div:first-child div{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 1rem;
+   
+}
+#presentation5 > div:first-child > div:nth-child(3) div:first-child div img:first-child{
+    position: absolute;
+    left: 12.5rem;
+    top: 163.6rem;
+}
+#presentation5 > div:first-child > div:nth-child(3) div:first-child div img:nth-child(2){
+    position: absolute;
+    left: 12.5rem;
+    top: 166.4rem;
+}
+#presentation5 > div:first-child > div:nth-child(3) div:first-child div img:nth-child(3){
+    position: absolute;
+    left: 12.5rem;
+    top: 169.2rem;
+}
+.barre-carre{
+    border: 0.5px solid #0d6502;
+}
+#presentation5 > div:first-child > div:nth-child(3) div:last-child{
+    width: 13rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 0.6rem;
+}
+#presentation5 > div:first-child > div:nth-child(3) div:last-child p{
+    font-size: 0.8rem;
+    font-family: proppins, sans-serif;
+}
+#presentation5 > div:nth-child(2){
+    /* border: 2px solid black; */
+    width: 18rem;
+    margin-top: 0.5rem;
+    background: url(images/photos/student.jpg) center/cover;
+    border-radius: 0.5rem;
+    box-shadow: 8px 5px 0 3px #0d6502;
+}
+.text-image{
+    font-family: proppins, sans-serif;
+    font-size: 0.6rem;
+    margin-top: 16.5rem;
+    margin-left: 14.6rem;
+    color: #f2f2f2;
+}
+#cours2{
+    /* border: 2px solid black; */
+    height: 8rem;
+}
+#cours2 hr{
+    margin-left: 23rem;
+    margin-right: 26rem;
+}
+#cours2 img{
+    position: absolute;
+    left: 28.2rem;
+    top: 180.2rem;
+    
+}
+#cours2 h2{
+    font-family: proppins, sans-serif;
+    font-size: 1.2rem;
+    margin-left: 23rem;
+    margin-top: 0.3rem;
+}
+#pieds-page{
+    /* border: 2px solid orange; */
+    height: 21.6rem;
+    background-color: #1c261a;
+}
+#pieds-page > div:first-child{
+    /* border: 2px solid red; */
+    height: 14rem;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding-left: 2re1;
+}
+#pieds-page > div:first-child > div{
+    /* border: 2px solid blue; */
+    height: 11rem;
+    width: 10rem;
+    margin-top: 2.2rem;
+}
+#pieds-page > div:first-child > div:first-child{
+    margin-left: 4rem;
+}
+#pieds-page > div:first-child > div:first-child h2{
+    font-size: 0.9rem;
+    font-family: proppins, sans-serif;
+    color: #ffffff;
+}
+.barre-pieds-page{
+    border: 0.5px solid #52b946;
+    margin-top: 0.3rem;
+    margin-right: 1.2rem;
+}
+#pieds-page > div:first-child > div:first-child p{
+    font-size: 0.7rem;
+    font-family: proppins, sans-serif;
+    color: #ffffff;
+    /* border: 1px solid red; */
+    margin-top: 1.2rem;
+    opacity: 0.7;
+}
+#pieds-page > div:first-child > div:first-child img{
+    margin-top: 0.6rem;
+}
+#pieds-page > div:first-child > div:nth-child(2) h2{
+    font-size: 0.9rem;
+    font-family: proppins, sans-serif;
+    color: #ffffff;
+}
+.barre-pieds-page2{
+    border: 0.5px solid #52b946;
+    margin-top: 0.3rem;
+    margin-right: 4.2rem;
+}
+#pieds-page > div:first-child > div:nth-child(2) ul{
+    /* border: 2px solid red; */
+    /* width: 10rem; */
+    height: 8re;
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    gap: 0.3rem;
+    margin-top: 0.9rem;
+}
+#pieds-page > div:first-child > div:nth-child(2) ul li::before{
+    content: ">";
+    color: #ffffff;
+    opacity: 0.7;
+    margin-right: 0.6rem;
+    font-size: 0.7rem;
+}
+#pieds-page > div:first-child > div:nth-child(2) ul li a{
+    font-family: proppins, sans-serif;
+    font-size: 0.8rem;
+    color: #ffffff;
+    text-decoration: none;
+    opacity: 0.7;
+}
+#pieds-page > div:first-child > div:nth-child(2) ul li a:hover{
+    color: #52b946;
+}
+#pieds-page > div:first-child > div:nth-child(2){
+    margin-right: 2.5rem;
+}
+#pieds-page > div:first-child > div:nth-child(3){
+    width: 12rem;
+}
+#pieds-page > div:first-child > div:nth-child(3) h2{
+    font-size: 0.9rem;
+    font-family: proppins, sans-serif;
+    color: #ffffff;
+}
+.barre-pieds-page3{
+    border: 0.5px solid #52b946;
+    margin-top: 0.3rem;
+    margin-right: 7.8rem;
+}
+#pieds-page > div:first-child > div:nth-child(3) > div > div{
+    /* border: 2px solid yellow; */
+    height: 8rem;
+    width: 3rem;
+}
+#pieds-page > div:first-child > div:nth-child(3) > div{
+    /* border: 2px solid green; */
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.7rem;
+}
+#pieds-page > div:first-child > div:nth-child(3) > div > div:first-child{
+    width: 1.5rem;
+}
+#pieds-page > div:first-child > div:nth-child(3) > div > div:nth-child(2){
+    width: 9.5rem;
+}
+#pieds-page > div:first-child > div:nth-child(3) > div > div:nth-child(2) p{
+    font-size: 0.7rem;
+    font-family: proppins, sans-serif;
+    color: #ffffff;
+    opacity: 0.7;
+}
+#pieds-page > div:first-child > div:nth-child(3) > div > div:nth-child(2) p:first-child{
+    margin-bottom: 0.5rem;
+    margin-top: 0.3rem;
+}
+#pieds-page > div:first-child > div:nth-child(3) > div > div:nth-child(2) p:nth-child(4){
+    margin-top: 0.5rem;
+}
+#pieds-page > div:first-child > div:nth-child(3) > div > div:nth-child(2) p:nth-child(2):hover{
+    color: #52b946;
+}
+#pieds-page > div:first-child > div:nth-child(3) > div > div:nth-child(2) p:nth-child(3):hover{
+    color: #52b946;
+}
+#pieds-page > div:first-child > div:nth-child(3) > div > div:nth-child(2) p:nth-child(4):hover{
+    color: #52b946;
+}
+
+#pieds-page > div:first-child > div:nth-child(4){
+    width: 12rem;
+    margin-right: 2rem;
+}
+#pieds-page > div:first-child > div:nth-child(4) h2{
+    font-size: 0.9rem;
+    font-family: proppins, sans-serif;
+    color: #ffffff;
+}
+.barre-pieds-page4{
+    border: 0.5px solid #52b946;
+    margin-top: 0.3rem;
+    margin-right: 8.1rem;
+}
+#pieds-page > div:first-child > div:nth-child(4) > div{
+    display: flex;
+    justify-content: space-between;
+}
+#pieds-page > div:first-child > div:nth-child(4) > div > div{
+    /* border: 2px solid green; */
+    height: 5rem;
+    width: 5rem;
+    margin-top: 0.8rem;
+}
+#pieds-page > div:first-child > div:nth-child(4) > div > div:first-child{
+    width: 6rem;
+}
+#pieds-page > div:first-child > div:nth-child(4) > div > div:nth-child(2){
+   width: 3.5rem;
+   display: flex;
+   flex-direction: column;
+   gap: 0.1rem;
+}
+#pieds-page > div:first-child > div:nth-child(4) > div > div:first-child strong{
+    font-family: proppins, sans-serif;
+    font-size: 0.7rem;
+    color: #ffffff;
+    opacity: 0.7;
+}
+#pieds-page > div:first-child > div:nth-child(4) > div > div:nth-child(2) p{
+    font-family: proppins, sans-serif;
+    font-size: 0.7rem;
+    color: #ffffff;
+    opacity: 0.7;
+    margin-top: 0.2rem;
+}
+#pieds-page > div:first-child > div:nth-child(4) a{
+    text-decoration: none;
+    color: #ffffff;
+    font-family: proppins, sans-serif;
+    font-size: 0.7rem;
+    border: 2px solid red;
+    position: absolute;
+    left: 46rem;
+    padding: 0.5rem 2.5rem;
+    border-radius: 1.3rem;
+    background-color: #52b946;
+    border: none;
+}
+#pieds-page > div:first-child > div:nth-child(4) a:hover{
+    background-color: #f2f2f2;
+    color: #52b946;
+    transform: scale(1.1);
+    transition: 1s;
+}
+#pieds-page > div:nth-child(2){
+    /* border: 2px solid red; */
+    height: 4rem;
+}
+#pieds-page > div:nth-child(3){
+    /* border: 2px solid red; */
+    height: 2.5rem;
+}
+.barre-fin{
+    border: 0.1px solid ;
+    opacity: 0.2;
+}
+#pieds-page > div:nth-child(3) p{
+    font-family: proppins, sans-serif;
+    font-size: 0.6rem;
+    opacity: 0.7;
+    margin-top: 1.5rem;
+    color: #ffffff;
+    margin-left: 4.7rem;
+}
